@@ -9,7 +9,7 @@ of a fluorescent signal.
   <sub><i>Figure 1. Toehold-mediated strand displacement in DNA hairpins, explained by worms </i></sub>
 </p> 
 
-Please note that the animation is meant to showcase the desired behaviour of the hairpin system. In reality, for instance, the hairpins  
+Please note that the animation is meant only to showcase the desired behaviour of the hairpin system. In reality, for instance, the hairpins  
 require a longer pairing element to prevent spontaneous opening. Furthermore, the reaction kinetics are currently unknown.  
   
 The appropriate dark quencher and fluorescent dye will be selected depending on the final sequence composition and have been omitted  
